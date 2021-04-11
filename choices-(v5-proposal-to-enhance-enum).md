@@ -1,4 +1,4 @@
-## This wiki is out of date.  Please see the new [json-schema-org/json-schema-spec](http://github.com/json-schema-org/json-schema-spec) repository.
+## THIS WIKI IS OBSOLETE.  PLEASE SEE THE NEW [JSON-SCHEMA-ORG/JSON-SCHEMA-SPEC](http://github.com/json-schema-org/json-schema-spec) REPOSITORY.
 
 ----
 

@@ -1,6 +1,4 @@
-# DEPRECATED
-
-_This repository is **deprecated**.  JSON Schema work continues under the [json-schema-org organization](https://github.com/json-schema-org/) and its repositories._
+## THIS WIKI IS OBSOLETE.  PLEASE SEE THE NEW [JSON-SCHEMA-ORG/JSON-SCHEMA-SPEC](http://github.com/json-schema-org/json-schema-spec) REPOSITORY.
 
 ## Welcome to (the former home of the) JSON Schema Wiki.
 
